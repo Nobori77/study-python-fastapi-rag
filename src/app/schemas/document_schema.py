@@ -10,7 +10,7 @@ class DocumentResponseDTO(BaseModel):
     id: int
     document_name: str
     document_s3_key: str
-    document_creadted_at: datetime
+    document_created_at: datetime
     member_id: int
 
     class Config:
